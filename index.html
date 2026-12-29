@@ -462,12 +462,12 @@
         function compartilharCartao() {
             if (!promessaAtual) return;
             const partes = promessaAtual.split(" — ");
-            const textoFormatado = `✨ *Preciosas Promessas* ✨\n\n_"${partes[0]}"_\n*${partes[1] || ""}*\n\nTire a sua promessa também:\n${LINK_APP}`;
+            const textoFormatado = ` *Preciosas Promessas* \n\n_"${partes[0]}"_\n*${partes[1] || ""}*\n\nTire a sua promessa também:\n${LINK_APP}`;
             abrirWhatsApp(textoFormatado);
         }
 
         function compartilharApp() {
-            const mensagemApp = `✨ *Caixinha de Preciosas Promessas* ✨\n\nTire uma palavra de Deus para o seu coração todos os dias! Acesse aqui:\n${LINK_APP}`;
+            const mensagemApp = ` *Caixinha de Preciosas Promessas* \n\nTire uma palavra de Deus para o seu coração todos os dias! Acesse aqui:\n${LINK_APP}`;
             abrirWhatsApp(mensagemApp);
         }
         function fecharCartao() {
